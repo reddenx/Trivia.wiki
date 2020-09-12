@@ -2,4 +2,4 @@ Welcome to the Trivia wiki!
 HOME HPAGE 
 
 ## MVP Epic Design (phase 0)
-[link](phase-0-design)
+[link](https://github.com/reddenx/Trivia/blob/master/docs/phase-0-design.md)
