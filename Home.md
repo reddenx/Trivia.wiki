@@ -1,6 +1,11 @@
 Welcome to the Trivia wiki!
 HOME HPAGE 
 
+# Project Management
 ## Phases
-1. [MVP Epic Design (phase 0)](https://github.com/reddenx/Trivia/blob/master/docs/phase-0-design.md)
-2. 1.0 "initial release"
+### MVP
+[Design document](https://github.com/reddenx/Trivia/blob/master/docs/phase-0-design.md)  
+[Project Kanban](https://github.com/reddenx/Trivia/projects/1)  
+
+### 1.0 "initial release"
+TODO
